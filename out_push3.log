@@ -1,0 +1,50 @@
+[main 0451604] Hush Now, Baby (Lilith) — frames review page (1/4)
+ 8 files changed, 90 insertions(+)
+ create mode 100644 hush-lilith-frames.html
+ create mode 100644 hush-lilith-frames_phone.html
+ create mode 100644 hush-lilith/frames/b001.png
+ create mode 100644 hush-lilith/frames/b002.png
+ create mode 100644 hush-lilith/frames/b003.png
+ create mode 100644 hush-lilith/frames/b004.png
+ create mode 100644 hush-lilith/frames/b005.png
+ create mode 100644 hush-lilith/frames/b006.png
+To https://github.com/ironmind1000/wl-anim-review.git
+   942b6e7..0451604  main -> main
+BATCH1 0
+[main c16c1da] Hush frames (2/4)
+ 6 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 hush-lilith/frames/b007.png
+ create mode 100644 hush-lilith/frames/b008.png
+ create mode 100644 hush-lilith/frames/b009.png
+ create mode 100644 hush-lilith/frames/b010.png
+ create mode 100644 hush-lilith/frames/b011.png
+ create mode 100644 hush-lilith/frames/b012.png
+To https://github.com/ironmind1000/wl-anim-review.git
+   0451604..c16c1da  main -> main
+BATCH2 0
+[main 525f3fe] Hush frames (3/4)
+ 6 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 hush-lilith/frames/b013.png
+ create mode 100644 hush-lilith/frames/b014.png
+ create mode 100644 hush-lilith/frames/b015.png
+ create mode 100644 hush-lilith/frames/b016.png
+ create mode 100644 hush-lilith/frames/b017.png
+ create mode 100644 hush-lilith/frames/b018.png
+error: RPC failed; curl 56 LibreSSL SSL_read: LibreSSL/3.3.6: error:1404C3FC:SSL routines:ST_OK:sslv3 alert bad record mac, errno 0
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+Everything up-to-date
+BATCH3 1
+[main f8c224f] Hush frames (4/4)
+ 4 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 hush-lilith/frames/b019.png
+ create mode 100644 hush-lilith/frames/b020.png
+ create mode 100644 hush-lilith/frames/b021.png
+ create mode 100644 hush-lilith/frames/b022.png
+error: RPC failed; curl 56 LibreSSL SSL_read: LibreSSL/3.3.6: error:1404C3FC:SSL routines:ST_OK:sslv3 alert bad record mac, errno 0
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+Everything up-to-date
+BATCH4 1
+c16c1da69f3f48dde06efa75d241091dfb72ba23	HEAD
+f8c224fbf00e833caf18bea42872545a73e7435f
