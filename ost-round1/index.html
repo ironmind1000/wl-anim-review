@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OST — раунд 1: базы и тамбнейлы (17)</title>
+<style>
+body{font-family:-apple-system,system-ui,sans-serif;background:#0d0f12;color:#eee;margin:0;padding:12px}
+h1{font-size:20px;margin:8px 0 2px}
+.sub{color:#aaa;font-size:14px;margin-bottom:12px}
+#panel{position:sticky;top:0;background:#171a1f;padding:10px;border-radius:10px;z-index:20;display:flex;gap:8px;flex-wrap:wrap;align-items:center;border:1px solid #2c313a}
+#panel button{background:#2f6f4f;color:#fff;border:0;padding:10px 14px;border-radius:8px;font-size:15px;cursor:pointer}
+#panel button.bak{background:#3a4150}
+#cnt{color:#9d9;font-size:14px}
+.warn{color:#e8b34b;font-size:13px;width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin-top:12px}
+@media (max-width:640px){.grid{grid-template-columns:1fr}}
+.card{background:#15181d;border:1px solid #2c313a;border-radius:12px;padding:12px}
+.card.on{border-color:#2f9e5f;box-shadow:0 0 0 1px #2f9e5f}
+.ttl{font-size:17px;font-weight:600}
+.dur{color:#8ab;font-weight:400;font-size:14px}
+.note{color:#aaa;font-size:13px;margin:4px 0 8px}
+audio{width:100%}
+.imgs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.imgs img{width:31%;border-radius:6px;cursor:zoom-in}
+.imgs img.big{width:100%}
+.chk{display:flex;gap:8px;align-items:center;margin:10px 0 6px;font-size:15px}
+.chk input{width:20px;height:20px}
+textarea.cm{width:100%;min-height:56px;background:#0a0c0f;color:#eee;border:1px solid #333;border-radius:8px;padding:8px;font-size:14px;box-sizing:border-box}
+textarea.cm.has{border-color:#e8b34b}
+#lb{display:none;position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:50;padding:16px;box-sizing:border-box}
+#lb img{max-width:96vw;max-height:74vh;display:block;margin:0 auto}
+#lbta{width:min(92vw,700px);display:block;margin:12px auto;min-height:60px;background:#111;color:#eee;border:1px solid #444;border-radius:8px;padding:8px;font-size:15px}
+#lbhint{color:#888;text-align:center;font-size:13px}
+#cpmodal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:60;padding:16px;box-sizing:border-box}
+#cpmodal textarea{width:100%;height:60vh;background:#111;color:#eee;border:1px solid #444;border-radius:8px;padding:10px;font-size:14px}
+#cpmodal button{background:#2f6f4f;color:#fff;border:0;padding:10px 16px;border-radius:8px;font-size:15px;margin-top:10px}
+</style></head><body>
+<h1>OST — раунд 1: базы и тамбнейлы (17)</h1>
+<div class="sub">Клипы раунда 1 собраны: Baba Yaga Vol. 3, Likho Vol. 3 (×2), Zmey Gorynych Vol. 3 (×2), Koschei Vol. 1 (×2), Leshy Vol. 1. Клик по картинке — зум. Отметь одобренное и пришли экспорт кнопкой выше.</div>
+<div id="panel">
+  <button onclick="copyAll()">📋 Скопировать все комменты</button>
+  <button class="bak" onclick="backup()">💾 Резервная копия</button>
+  <span id="cnt"></span>
+  <div class="warn">⚠️ Комментарии живут в этом браузере: не открывай страницу в другом приложении и жми копию/резерв до обновления страницы.</div>
+</div>
+<div class="grid"><div class="card" data-k="ost_r1gh_by_base"><div class="ttl">База — Baba Yaga Vol. 3</div><div class="note">Новая база от 24.11</div><div class="imgs"><img class="big" src="baba-yaga3_base.jpg" onclick="openLb(this.src,'ost_r1gh_by_base')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_by_v1"><div class="ttl">Baba Yaga Vol. 3 — тамб v1</div><div class="note">«SHE KNOWS YOUR NAME»</div><div class="imgs"><img class="big" src="baba-yaga3_thumb_v1.jpg" onclick="openLb(this.src,'ost_r1gh_by_v1')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_by_v2"><div class="ttl">Baba Yaga Vol. 3 — тамб v2</div><div class="note">«DON’T FOLLOW THE LIGHT»</div><div class="imgs"><img class="big" src="baba-yaga3_thumb_v2.jpg" onclick="openLb(this.src,'ost_r1gh_by_v2')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_by_v3"><div class="ttl">Baba Yaga Vol. 3 — тамб v3</div><div class="note">«SHE WAITS IN THE WOODS»</div><div class="imgs"><img class="big" src="baba-yaga3_thumb_v3.jpg" onclick="openLb(this.src,'ost_r1gh_by_v3')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_likho_base"><div class="ttl">База — Likho Vol. 3</div><div class="note">Новая база от 24.11</div><div class="imgs"><img class="big" src="likho3_base.jpg" onclick="openLb(this.src,'ost_r1gh_likho_base')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_likho_v1"><div class="ttl">Likho Vol. 3 — тамб v1</div><div class="note">«ONE EYE SEES ALL»</div><div class="imgs"><img class="big" src="likho3_thumb_v1.jpg" onclick="openLb(this.src,'ost_r1gh_likho_v1')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_likho_v2"><div class="ttl">Likho Vol. 3 — тамб v2</div><div class="note">«IT FOLLOWS YOU HOME»</div><div class="imgs"><img class="big" src="likho3_thumb_v2.jpg" onclick="openLb(this.src,'ost_r1gh_likho_v2')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_likho_v3"><div class="ttl">Likho Vol. 3 — тамб v3</div><div class="note">«YOUR LUCK ENDS HERE»</div><div class="imgs"><img class="big" src="likho3_thumb_v3.jpg" onclick="openLb(this.src,'ost_r1gh_likho_v3')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_zmey_v1"><div class="ttl">Zmey Gorynych Vol. 3 — тамб v1</div><div class="note">«THREE HEADS NO MERCY»</div><div class="imgs"><img class="big" src="zmey3_thumb_v1.jpg" onclick="openLb(this.src,'ost_r1gh_zmey_v1')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_zmey_v2"><div class="ttl">Zmey Gorynych Vol. 3 — тамб v2</div><div class="note">«THREE MOUTHS OF FIRE»</div><div class="imgs"><img class="big" src="zmey3_thumb_v2.jpg" onclick="openLb(this.src,'ost_r1gh_zmey_v2')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_zmey_v3"><div class="ttl">Zmey Gorynych Vol. 3 — тамб v3</div><div class="note">«FEAR HAS THREE FACES»</div><div class="imgs"><img class="big" src="zmey3_thumb_v3.jpg" onclick="openLb(this.src,'ost_r1gh_zmey_v3')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_koschei_v1"><div class="ttl">Koschei Vol. 1 — тамб v1</div><div class="note">«HE CANNOT DIE»</div><div class="imgs"><img class="big" src="koschei1_thumb_v1.jpg" onclick="openLb(this.src,'ost_r1gh_koschei_v1')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_koschei_v2"><div class="ttl">Koschei Vol. 1 — тамб v2</div><div class="note">«HIS DEATH IS HIDDEN»</div><div class="imgs"><img class="big" src="koschei1_thumb_v2.jpg" onclick="openLb(this.src,'ost_r1gh_koschei_v2')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_koschei_v3"><div class="ttl">Koschei Vol. 1 — тамб v3</div><div class="note">«EVEN DEATH FEARS HIM»</div><div class="imgs"><img class="big" src="koschei1_thumb_v3.jpg" onclick="openLb(this.src,'ost_r1gh_koschei_v3')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_leshy_v1"><div class="ttl">Leshy Vol. 1 — тамб v1</div><div class="note">«THE FOREST WATCHES»</div><div class="imgs"><img class="big" src="leshy1_thumb_v1.jpg" onclick="openLb(this.src,'ost_r1gh_leshy_v1')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_leshy_v2"><div class="ttl">Leshy Vol. 1 — тамб v2</div><div class="note">«DON’T ANSWER HIS VOICE»</div><div class="imgs"><img class="big" src="leshy1_thumb_v2.jpg" onclick="openLb(this.src,'ost_r1gh_leshy_v2')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div>
+<div class="card" data-k="ost_r1gh_leshy_v3"><div class="ttl">Leshy Vol. 1 — тамб v3</div><div class="note">«YOU ARE ALREADY LOST»</div><div class="imgs"><img class="big" src="leshy1_thumb_v3.jpg" onclick="openLb(this.src,'ost_r1gh_leshy_v3')"></div><label class="chk"><input type="checkbox" class="appr"> ✅ Берём в работу</label><textarea class="cm" placeholder="Комментарий…"></textarea></div></div>
+<div id="lb"><img id="lbimg"><textarea id="lbta" placeholder="Комментарий…"></textarea><div id="lbhint">Esc или клик вне картинки — закрыть</div></div>
+<div id="cpmodal"><div style="color:#eee;margin-bottom:8px">Зажми текст → Выбрать всё → Копировать, затем пришли мне в чат:</div><textarea id="cptext" readonly></textarea><button onclick="document.getElementById('cpmodal').style.display='none'">Закрыть</button></div>
+<script>
+var NL=String.fromCharCode(10);
+function cards(){return document.querySelectorAll('.card');}
+function updCnt(){var n=0;cards().forEach(function(c){var ok=c.querySelector('.appr').checked;var t=c.querySelector('textarea.cm').value.trim();if(ok||t)n++;});document.getElementById('cnt').textContent='Отмечено: '+n+' из '+cards().length;}
+function save(c){var k=c.getAttribute('data-k');var ta=c.querySelector('textarea.cm');var cb=c.querySelector('.appr');localStorage.setItem(k,ta.value);localStorage.setItem(k+'_approve',cb.checked?'1':'');ta.classList.toggle('has',!!ta.value.trim());c.classList.toggle('on',cb.checked);updCnt();}
+function load(){cards().forEach(function(c){var k=c.getAttribute('data-k');var ta=c.querySelector('textarea.cm');var cb=c.querySelector('.appr');ta.value=localStorage.getItem(k)||'';cb.checked=localStorage.getItem(k+'_approve')==='1';ta.classList.toggle('has',!!ta.value.trim());c.classList.toggle('on',cb.checked);ta.addEventListener('input',function(){save(c);});cb.addEventListener('change',function(){save(c);});});updCnt();}
+function collect(){var out=[];cards().forEach(function(c){var k=c.getAttribute('data-k');var ok=c.querySelector('.appr').checked;var t=c.querySelector('textarea.cm').value.trim();out.push(k+': '+(ok?'✅ БЕРЁМ В РАБОТУ':'⛔ не берём'));if(t)out.push(t);});return out.join(NL);}
+function showModal(txt){document.getElementById('cptext').value=txt;document.getElementById('cpmodal').style.display='block';}
+function copyAll(){var txt=collect();var done=function(){alert('Скопировано ✅ Пришли мне в чат OST');};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done).catch(function(){fallbackCopy(txt,done);});}else{fallbackCopy(txt,done);}}
+function fallbackCopy(txt,done){var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(ta);if(ok){done();}else{showModal(txt);}}
+function backup(){var txt=collect();var b=new Blob([txt],{type:'text/plain'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='ost_r1gh_backup.txt';a.click();}
+var lbkey=null;
+function openLb(src,k){lbkey=k;document.getElementById('lbimg').src=src;document.getElementById('lbta').value=localStorage.getItem(k)||'';document.getElementById('lb').style.display='block';}
+function closeLb(){document.getElementById('lb').style.display='none';lbkey=null;}
+document.getElementById('lbta').addEventListener('input',function(){if(!lbkey)return;localStorage.setItem(lbkey,this.value);cards().forEach(function(c){if(c.getAttribute('data-k')===lbkey){c.querySelector('textarea.cm').value=document.getElementById('lbta').value;save(c);}});});
+document.getElementById('lb').addEventListener('click',function(e){if(e.target.id==='lb')closeLb();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb();});
+load();
+</script>
+</body></html>
