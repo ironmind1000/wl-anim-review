@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siren Head — «Один день из жизни монстра», ролик 4: щиты и кадры</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0d0f12;color:#e8eaed}
+.bar{position:sticky;top:0;z-index:50;background:#14171cee;backdrop-filter:blur(6px);padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;border-bottom:1px solid #262b33}
+.bar button{background:#ffb020;border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer}
+.bar button.ghost{background:#262b33;color:#e8eaed}
+.warn{width:100%;color:#ffb020;font-size:.85em}
+.card{background:#14171c;border:2px solid #262b33;border-radius:12px;padding:10px}
+.card.appr{border-color:#2ea043}
+.card img{width:100%;object-fit:cover;border-radius:8px;cursor:zoom-in;display:block;background:#000}
+.bn{font-weight:800;color:#ffb020;margin:8px 0 2px}
+.tx{color:#e8eaed}
+.ru{color:#9aa3ad;font-size:.88em;margin-top:2px}
+textarea.cm{width:100%;margin-top:8px;background:#0d0f12;color:#e8eaed;border:1px solid #333a45;border-radius:8px;padding:7px;font:inherit;resize:vertical}
+textarea.cm.has{border-color:#ffb020}
+label.ap{display:flex;gap:8px;align-items:center;margin-top:8px;cursor:pointer;color:#e8eaed}
+label.ap input{width:20px;height:20px;accent-color:#2ea043}
+#lb{position:fixed;inset:0;background:#000d;display:none;z-index:100;flex-direction:column;align-items:center;justify-content:center;padding:14px;overflow:auto}
+#lb.open{display:flex}
+#lb .x{position:absolute;top:10px;right:16px;font-size:30px;color:#fff;cursor:pointer;background:none;border:0}
+#cpmodal{position:fixed;inset:0;background:#000e;display:none;z-index:200;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+#cpmodal.open{display:flex}
+#cpmodal textarea{width:min(900px,94vw);height:50vh;background:#14171c;color:#e8eaed;border:1px solid #ffb020;border-radius:8px;padding:10px;font:inherit}
+
+body{font:15px/1.45 -apple-system,'Segoe UI',Roboto,sans-serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;padding:14px}
+.bar b{font-size:16px}
+.bar button{font-size:14px}
+#lb img{max-height:76vh;max-width:92vw;border-radius:10px}
+#lb img.port{max-width:70vw}
+#lb .cap{color:#ffb020;font-weight:800;margin:10px 0 4px}
+#lb .txl{max-width:900px;text-align:center}
+#lb .rul{color:#9aa3ad;font-size:.9em;max-width:900px;text-align:center}
+#lb textarea{width:min(900px,92vw);margin-top:10px;background:#14171c;color:#e8eaed;border:1px solid #ffb020;border-radius:8px;padding:9px;font:inherit}
+</style></head>
+<body>
+<div class="bar"><b>Siren Head — «Один день из жизни монстра», ролик 4: щиты и кадры</b>
+<button onclick="copyAll()">📋 Скопировать все комменты</button>
+<button class="ghost" onclick="backup()">💾 Резервная копия</button>
+<button class="ghost" onclick="clr()">Очистить</button>
+<span id="cnt">0 коммент.</span><span id="acnt"></span>
+<div class="warn">⚠️ Комментарии и отметки живут только в этом браузере на этом устройстве: не открывай страницу в другом приложении и жми «Скопировать все комменты» или «💾 Резервная копия» до обновления страницы.</div>
+</div>
+<div class="grid">
+<div class="card">
+<img src="siren_stills/sheet_sirenhead.png?v=1797229089" data-k="siren_day_sheet1" data-port="1" data-head="ЩИТ — Siren Head" data-en="Character sheet: Siren Head. Front / profile / siren close-up — three views on a dark studio background." data-ru="Щит персонажа: Siren Head. Фронт / профиль / крупный план сирен — три вида на тёмном студийном фоне." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">ЩИТ — Siren Head</div>
+<div class="tx">🎙 Character sheet: Siren Head. Front / profile / siren close-up — three views on a dark studio background.</div>
+<div class="ru">Щит персонажа: Siren Head. Фронт / профиль / крупный план сирен — три вида на тёмном студийном фоне.</div>
+<textarea class="cm" data-k="siren_day_sheet1" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="siren_day_sheet1"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="siren_stills/sheet_milo.png?v=1797229090" data-k="siren_day_sheet2" data-port="1" data-head="ЩИТ — Milo (мальчик)" data-en="Character sheet: Milo, a 7-year-old boy in a red hoodie. Front / profile / face close-up." data-ru="Щит персонажа: Milo, мальчик 7 лет в красном худи. Фронт / профиль / крупный план лица." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">ЩИТ — Milo (мальчик)</div>
+<div class="tx">🎙 Character sheet: Milo, a 7-year-old boy in a red hoodie. Front / profile / face close-up.</div>
+<div class="ru">Щит персонажа: Milo, мальчик 7 лет в красном худи. Фронт / профиль / крупный план лица.</div>
+<textarea class="cm" data-k="siren_day_sheet2" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="siren_day_sheet2"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="siren_stills/s1.png?v=1797229090" data-k="siren_day_s1" data-port="1" data-head="СТИЛЛ 1 — ПИК: сирены над площадкой" data-en="At the playground, Siren Head rose between the trees. Both sirens opened wide. Birds fell from the wires, and every child covered both ears." data-ru="На детской площадке Siren Head поднялся между деревьями. Обе сирены раскрылись. Птицы попадали с проводов, и каждый ребёнок закрыл уши ладонями." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 1 — ПИК: сирены над площадкой</div>
+<div class="tx">🎙 At the playground, Siren Head rose between the trees. Both sirens opened wide. Birds fell from the wires, and every child covered both ears.</div>
+<div class="ru">На детской площадке Siren Head поднялся между деревьями. Обе сирены раскрылись. Птицы попадали с проводов, и каждый ребёнок закрыл уши ладонями.</div>
+<textarea class="cm" data-k="siren_day_s1" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="siren_day_s1"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="siren_stills/s2.png?v=1797229090" data-k="siren_day_s2" data-port="1" data-head="СТИЛЛ 2 — рассвет в соснах" data-en="But Siren Head&#x27;s day started at dawn in the pines. Siren Head collects voices. A voice belongs to him only when a living person answers." data-ru="Но день Siren Head начался на рассвете в сосновом лесу. Siren Head собирает голоса. Голос принадлежит ему, только если живой человек ответил." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 2 — рассвет в соснах</div>
+<div class="tx">🎙 But Siren Head&#x27;s day started at dawn in the pines. Siren Head collects voices. A voice belongs to him only when a living person answers.</div>
+<div class="ru">Но день Siren Head начался на рассвете в сосновом лесу. Siren Head собирает голоса. Голос принадлежит ему, только если живой человек ответил.</div>
+<textarea class="cm" data-k="siren_day_s2" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="siren_day_s2"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="siren_stills/s3.png?v=1797229090" data-k="siren_day_s3" data-port="1" data-head="СТИЛЛ 3 — бегун на тропе" data-en="At nine, Siren Head practiced a voice: a lost boy, crying. A jogger stopped. The cry repeated word for word, and the jogger ran on." data-ru="В девять Siren Head тренировал голос: потерявшийся мальчик плачет. Бегун остановился. Плач повторился слово в слово, и бегун побежал дальше." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 3 — бегун на тропе</div>
+<div class="tx">🎙 At nine, Siren Head practiced a voice: a lost boy, crying. A jogger stopped. The cry repeated word for word, and the jogger ran on.</div>
+<div class="ru">В девять Siren Head тренировал голос: потерявшийся мальчик плачет. Бегун остановился. Плач повторился слово в слово, и бегун побежал дальше.</div>
+<textarea class="cm" data-k="siren_day_s3" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="siren_day_s3"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="siren_stills/s4.png?v=1797229090" data-k="siren_day_s4" data-port="1" data-head="СТИЛЛ 4 — старик и собака" data-en="Siren Head practiced a woman calling a dog. An old man answered: &#x27;Who is calling?&#x27; His dog barked at the trees, and the old man went inside." data-ru="Siren Head тренировал женщину, зовущую собаку. Старик ответил: «Кто зовёт?» Его собака залаяла на деревья, и старик ушёл в дом." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 4 — старик и собака</div>
+<div class="tx">🎙 Siren Head practiced a woman calling a dog. An old man answered: &#x27;Who is calling?&#x27; His dog barked at the trees, and the old man went inside.</div>
+<div class="ru">Siren Head тренировал женщину, зовущую собаку. Старик ответил: «Кто зовёт?» Его собака залаяла на деревья, и старик ушёл в дом.</div>
+<textarea class="cm" data-k="siren_day_s4" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="siren_day_s4"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="siren_stills/s5.png?v=1797229090" data-k="siren_day_s5" data-port="1" data-head="СТИЛЛ 5 — рейнджер у линии деревьев" data-en="At noon, the town&#x27;s radios crackled with static. At three, a ranger checked the tree line. Siren Head stood thin as a pole." data-ru="В полдень рации города трещали помехами. В три рейнджер проверял линию деревьев. Siren Head стоял тонкий, как столб." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 5 — рейнджер у линии деревьев</div>
+<div class="tx">🎙 At noon, the town&#x27;s radios crackled with static. At three, a ranger checked the tree line. Siren Head stood thin as a pole.</div>
+<div class="ru">В полдень рации города трещали помехами. В три рейнджер проверял линию деревьев. Siren Head стоял тонкий, как столб.</div>
+<textarea class="cm" data-k="siren_day_s5" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="siren_day_s5"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="siren_stills/s6.png?v=1797229090" data-k="siren_day_s6" data-port="1" data-head="СТИЛЛ 6 — вечер: мама и Milo" data-en="By evening, parents took their children home early. One mother stayed, talking on her phone. Her son Milo played alone on the climbing frame." data-ru="К вечеру родители рано увели детей домой. Одна мать осталась и говорила по телефону. Её сын Milo играл один на лазалке." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 6 — вечер: мама и Milo</div>
+<div class="tx">🎙 By evening, parents took their children home early. One mother stayed, talking on her phone. Her son Milo played alone on the climbing frame.</div>
+<div class="ru">К вечеру родители рано увели детей домой. Одна мать осталась и говорила по телефону. Её сын Milo играл один на лазалке.</div>
+<textarea class="cm" data-k="siren_day_s6" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="siren_day_s6"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="siren_stills/s7.png?v=1797229090" data-k="siren_day_s7" data-port="1" data-head="СТИЛЛ 7 — мать зовёт Milo" data-en="All evening, the mother called: &#x27;Milo, do not climb so high.&#x27; Siren Head listened. By dark, he knew the mother&#x27;s voice by heart." data-ru="Весь вечер мать звала: «Milo, не забирайся так высоко». Siren Head слушал. К темноте он знал голос матери наизусть." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 7 — мать зовёт Milo</div>
+<div class="tx">🎙 All evening, the mother called: &#x27;Milo, do not climb so high.&#x27; Siren Head listened. By dark, he knew the mother&#x27;s voice by heart.</div>
+<div class="ru">Весь вечер мать звала: «Milo, не забирайся так высоко». Siren Head слушал. К темноте он знал голос матери наизусть.</div>
+<textarea class="cm" data-k="siren_day_s7" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="siren_day_s7"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="siren_stills/s8.png?v=1797229090" data-k="siren_day_s8" data-port="1" data-head="СТИЛЛ 8 — Milo смотрит в темноту" data-en="From the trees, Siren Head called in the mother&#x27;s voice: &#x27;Milo. Come here. We are going home.&#x27; Milo stopped and looked at his mother. Her mouth was closed." data-ru="Из деревьев Siren Head позвал голосом матери: «Milo. Иди сюда. Мы идём домой». Milo замер и посмотрел на мать. Её рот был закрыт." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 8 — Milo смотрит в темноту</div>
+<div class="tx">🎙 From the trees, Siren Head called in the mother&#x27;s voice: &#x27;Milo. Come here. We are going home.&#x27; Milo stopped and looked at his mother. Her mouth was closed.</div>
+<div class="ru">Из деревьев Siren Head позвал голосом матери: «Milo. Иди сюда. Мы идём домой». Milo замер и посмотрел на мать. Её рот был закрыт.</div>
+<textarea class="cm" data-k="siren_day_s8" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="siren_day_s8"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+</div>
+<div id="lb"><button class="x" onclick="closeLb()">×</button>
+<img id="lbimg" alt="">
+<div class="cap" id="lbcap"></div>
+<div class="txl" id="lbtx"></div>
+<div class="rul" id="lbru"></div>
+<textarea id="lbt" rows="2" placeholder="Комментарий…" oninput="lbSave(this)"></textarea>
+</div>
+<div id="cpmodal"><div style="color:#ffb020;font-weight:800;margin-bottom:8px">Зажми текст → Выбрать всё → Копировать</div>
+<textarea id="cptext" readonly></textarea>
+<button class="ghost" style="background:#262b33;color:#e8eaed;border:0;border-radius:8px;padding:10px 16px;margin-top:10px;font-weight:700;cursor:pointer" onclick="closeModal()">Закрыть</button></div>
+<script>
+const P='short_';
+const tas=[...document.querySelectorAll('textarea.cm')];
+const cbs=[...document.querySelectorAll('input.apcb')];
+function cnt(){let n=0;tas.forEach(t=>{if((localStorage.getItem(P+t.dataset.k)||'').trim())n++});document.getElementById('cnt').textContent=n+' коммент.'}
+function acnt(){let n=0;cbs.forEach(c=>{if(localStorage.getItem(P+c.dataset.k+'_approve')==='1')n++});document.getElementById('acnt').textContent='Утверждено на оживление: '+n+' из '+cbs.length}
+function save(t){localStorage.setItem(P+t.dataset.k,t.value);t.classList.toggle('has',!!t.value.trim());cnt();syncLb(t)}
+function syncLb(t){const lt=document.getElementById('lbt');if(lt&&lt.dataset.k===t.dataset.k&&lt.value!==t.value)lt.value=t.value}
+tas.forEach(t=>{const v=localStorage.getItem(P+t.dataset.k);if(v){t.value=v;t.classList.add('has')}t.addEventListener('input',()=>save(t))});
+cbs.forEach(c=>{const on=localStorage.getItem(P+c.dataset.k+'_approve')==='1';c.checked=on;c.closest('.card').classList.toggle('appr',on);c.addEventListener('change',()=>{localStorage.setItem(P+c.dataset.k+'_approve',c.checked?'1':'0');c.closest('.card').classList.toggle('appr',c.checked);acnt()})});
+function collect(){const lines=[];tas.forEach(t=>{const k=t.dataset.k;const ap=localStorage.getItem(P+k+'_approve')==='1';lines.push(k+': '+(ap?'\u2705 УТВЕРЖДЕНО НА ОЖИВЛЕНИЕ':'\u26d4 не утверждено'));const v=(localStorage.getItem(P+k)||t.value||'').trim();if(v)lines.push(k+' коммент: '+v)});return lines.join('\n')}
+function copyAll(){const out=collect();
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(out).then(()=>alert('Скопировано всё: комменты и отметки')).catch(()=>fallbackCopy(out))}else{fallbackCopy(out)}}
+function fallbackCopy(out){try{const ta=document.createElement('textarea');ta.value=out;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();const ok=document.execCommand('copy');document.body.removeChild(ta);if(ok){alert('Скопировано (запасной путь)');return}}catch(e){}showModal(out)}
+function showModal(out){document.getElementById('cptext').value=out;document.getElementById('cpmodal').classList.add('open')}
+function closeModal(){document.getElementById('cpmodal').classList.remove('open')}
+function backup(){const out=collect();const b=new Blob([out],{type:'text/plain'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='siren_day_comments.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+function clr(){if(!confirm('Очистить все комментарии и отметки?'))return;tas.forEach(t=>{localStorage.removeItem(P+t.dataset.k);t.value='';t.classList.remove('has')});cbs.forEach(c=>{localStorage.removeItem(P+c.dataset.k+'_approve');c.checked=false;c.closest('.card').classList.remove('appr')});cnt();acnt()}
+let lbKey=null;
+function zoom(img){const lb=document.getElementById('lb');const li=document.getElementById('lbimg');li.src=img.src;li.className=img.dataset.port==='1'?'port':'';document.getElementById('lbcap').textContent=img.dataset.head;document.getElementById('lbtx').textContent=img.dataset.en;document.getElementById('lbru').textContent=img.dataset.ru;lbKey=img.dataset.k;const lt=document.getElementById('lbt');lt.dataset.k=lbKey;lt.value=localStorage.getItem(P+lbKey)||'';lb.classList.add('open')}
+function closeLb(){document.getElementById('lb').classList.remove('open')}
+function lbSave(t){localStorage.setItem(P+t.dataset.k,t.value);const card=document.querySelector('textarea.cm[data-k="'+t.dataset.k+'"]');if(card){card.value=t.value;card.classList.toggle('has',!!t.value.trim())}cnt()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeLb();closeModal()}});
+cnt();acnt();
+</script>
+</body></html>

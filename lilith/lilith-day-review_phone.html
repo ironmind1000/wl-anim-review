@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lilith — «Один день из жизни монстра», ролик 2: щиты и кадры</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0d0f12;color:#e8eaed}
+.bar{position:sticky;top:0;z-index:50;background:#14171cee;backdrop-filter:blur(6px);padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;border-bottom:1px solid #262b33}
+.bar button{background:#ffb020;border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer}
+.bar button.ghost{background:#262b33;color:#e8eaed}
+.warn{width:100%;color:#ffb020;font-size:.85em}
+.card{background:#14171c;border:2px solid #262b33;border-radius:12px;padding:10px}
+.card.appr{border-color:#2ea043}
+.card img{width:100%;object-fit:cover;border-radius:8px;cursor:zoom-in;display:block;background:#000}
+.bn{font-weight:800;color:#ffb020;margin:8px 0 2px}
+.tx{color:#e8eaed}
+.ru{color:#9aa3ad;font-size:.88em;margin-top:2px}
+textarea.cm{width:100%;margin-top:8px;background:#0d0f12;color:#e8eaed;border:1px solid #333a45;border-radius:8px;padding:7px;font:inherit;resize:vertical}
+textarea.cm.has{border-color:#ffb020}
+label.ap{display:flex;gap:8px;align-items:center;margin-top:8px;cursor:pointer;color:#e8eaed}
+label.ap input{width:20px;height:20px;accent-color:#2ea043}
+#lb{position:fixed;inset:0;background:#000d;display:none;z-index:100;flex-direction:column;align-items:center;justify-content:center;padding:14px;overflow:auto}
+#lb.open{display:flex}
+#lb .x{position:absolute;top:10px;right:16px;font-size:30px;color:#fff;cursor:pointer;background:none;border:0}
+#cpmodal{position:fixed;inset:0;background:#000e;display:none;z-index:200;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+#cpmodal.open{display:flex}
+#cpmodal textarea{width:min(900px,94vw);height:50vh;background:#14171c;color:#e8eaed;border:1px solid #ffb020;border-radius:8px;padding:10px;font:inherit}
+
+body{font:17px/1.5 -apple-system,'Segoe UI',Roboto,sans-serif}
+.grid{display:grid;grid-template-columns:1fr;gap:16px;padding:12px}
+.bar b{font-size:17px}
+.bar button{border-radius:10px;padding:12px 16px;font-size:16px}
+.card{border-radius:14px}
+.card img{border-radius:10px}
+.bn{font-size:18px;margin:10px 0 2px}
+.ru{font-size:.92em;margin-top:3px}
+textarea.cm{margin-top:10px;border-radius:10px;padding:10px;min-height:64px}
+#lb{justify-content:flex-start}
+#lb img{width:100%;max-height:56vh;object-fit:contain;border-radius:10px;margin-top:34px}
+#lb img.port{width:auto;max-width:100%}
+#lb .cap{color:#ffb020;font-weight:800;margin:10px 0 4px;font-size:18px}
+#lb .txl{text-align:left;width:100%}
+#lb .rul{color:#9aa3ad;font-size:.92em;text-align:left;width:100%}
+#lb textarea{width:100%;margin-top:10px;background:#14171c;color:#e8eaed;border:1px solid #ffb020;border-radius:10px;padding:10px;font:inherit;min-height:80px}
+</style></head>
+<body>
+<div class="bar"><b>Lilith — «Один день из жизни монстра», ролик 2: щиты и кадры</b>
+<button onclick="copyAll()">📋 Скопировать все комменты</button>
+<button class="ghost" onclick="backup()">💾 Резервная копия</button>
+<button class="ghost" onclick="clr()">Очистить</button>
+<span id="cnt">0 коммент.</span><span id="acnt"></span>
+<div class="warn">⚠️ Комментарии и отметки живут только в этом браузере на этом устройстве: не открывай страницу в другом приложении и жми «Скопировать все комменты» или «💾 Резервная копия» до обновления страницы.</div>
+</div>
+<div class="grid">
+<div class="card">
+<img src="lilith_stills/sheet_lilith.png?v=1797229088" data-k="lilith_day_sheet1" data-port="1" data-head="ЩИТ — Lilith" data-en="Character sheet: Lilith. Front / profile / face close-up — three views on a dark studio background." data-ru="Щит персонажа: Lilith. Фронт / профиль / крупный план лица — три вида на тёмном студийном фоне." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">ЩИТ — Lilith</div>
+<div class="tx">🎙 Character sheet: Lilith. Front / profile / face close-up — three views on a dark studio background.</div>
+<div class="ru">Щит персонажа: Lilith. Фронт / профиль / крупный план лица — три вида на тёмном студийном фоне.</div>
+<textarea class="cm" data-k="lilith_day_sheet1" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="lilith_day_sheet1"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="lilith_stills/sheet_anna.png?v=1797229088" data-k="lilith_day_sheet2" data-port="1" data-head="ЩИТ — Anna (мать)" data-en="Character sheet: Anna, a 28-year-old mother. Front / profile / face close-up." data-ru="Щит персонажа: Anna, мать, 28 лет. Фронт / профиль / крупный план лица." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">ЩИТ — Anna (мать)</div>
+<div class="tx">🎙 Character sheet: Anna, a 28-year-old mother. Front / profile / face close-up.</div>
+<div class="ru">Щит персонажа: Anna, мать, 28 лет. Фронт / профиль / крупный план лица.</div>
+<textarea class="cm" data-k="lilith_day_sheet2" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="lilith_day_sheet2"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="lilith_stills/sheet_baby.png?v=1797229088" data-k="lilith_day_sheet3" data-port="1" data-head="ЩИТ — младенец" data-en="Reference sheet: a newborn girl in a mustard-yellow blanket. Three views." data-ru="Щит персонажа: новорождённая девочка в горчично-жёлтом одеяле. Три вида." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">ЩИТ — младенец</div>
+<div class="tx">🎙 Reference sheet: a newborn girl in a mustard-yellow blanket. Three views.</div>
+<div class="ru">Щит персонажа: новорождённая девочка в горчично-жёлтом одеяле. Три вида.</div>
+<textarea class="cm" data-k="lilith_day_sheet3" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="lilith_day_sheet3"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="lilith_stills/s1.png?v=1797229088" data-k="lilith_day_s1" data-port="1" data-head="СТИЛЛ 1 — ПИК: Lilith забирает младенца" data-en="The house was quiet. Anna slept beside the crib. Lilith bent over the crib and lifted the baby into her arms. The baby did not cry." data-ru="Дом был тих. Anna спала рядом с кроваткой. Lilith склонилась над кроваткой и подняла младенца на руки. Младенец не заплакал." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 1 — ПИК: Lilith забирает младенца</div>
+<div class="tx">🎙 The house was quiet. Anna slept beside the crib. Lilith bent over the crib and lifted the baby into her arms. The baby did not cry.</div>
+<div class="ru">Дом был тих. Anna спала рядом с кроваткой. Lilith склонилась над кроваткой и подняла младенца на руки. Младенец не заплакал.</div>
+<textarea class="cm" data-k="lilith_day_s1" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="lilith_day_s1"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="lilith_stills/s2.png?v=1797229088" data-k="lilith_day_s2" data-port="1" data-head="СТИЛЛ 2 — закат над городком" data-en="But Lilith&#x27;s night started at sunset. A law rules her rounds: Lilith takes only a child nobody answers." data-ru="Но ночь Lilith началась на закате. Её обходы подчинены закону: Lilith забирает только ребёнка, на чей плач никто не отвечает." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 2 — закат над городком</div>
+<div class="tx">🎙 But Lilith&#x27;s night started at sunset. A law rules her rounds: Lilith takes only a child nobody answers.</div>
+<div class="ru">Но ночь Lilith началась на закате. Её обходы подчинены закону: Lilith забирает только ребёнка, на чей плач никто не отвечает.</div>
+<textarea class="cm" data-k="lilith_day_s2" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="lilith_day_s2"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="lilith_stills/s3.png?v=1797229088" data-k="lilith_day_s3" data-port="1" data-head="СТИЛЛ 3 — первый дом: мать успела" data-en="At the first house, a baby cried. The mother woke at the first cry and took the baby up. Lilith turned from the window." data-ru="В первом доме младенец заплакал. Мать проснулась на первый же плач и взяла младенца на руки. Lilith отвернулась от окна." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 3 — первый дом: мать успела</div>
+<div class="tx">🎙 At the first house, a baby cried. The mother woke at the first cry and took the baby up. Lilith turned from the window.</div>
+<div class="ru">В первом доме младенец заплакал. Мать проснулась на первый же плач и взяла младенца на руки. Lilith отвернулась от окна.</div>
+<textarea class="cm" data-k="lilith_day_s3" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="lilith_day_s3"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="lilith_stills/s4.png?v=1797229088" data-k="lilith_day_s4" data-port="1" data-head="СТИЛЛ 4 — второй дом: отец с радионяней" data-en="At the second house, a father slept on a couch, a monitor in his hand. The baby cried twice. The father stood in the doorway before the third cry." data-ru="Во втором доме отец спал на диване с радионяней в руке. Младенец заплакал дважды. Отец стоял в дверях до третьего плача." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 4 — второй дом: отец с радионяней</div>
+<div class="tx">🎙 At the second house, a father slept on a couch, a monitor in his hand. The baby cried twice. The father stood in the doorway before the third cry.</div>
+<div class="ru">Во втором доме отец спал на диване с радионяней в руке. Младенец заплакал дважды. Отец стоял в дверях до третьего плача.</div>
+<textarea class="cm" data-k="lilith_day_s4" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="lilith_day_s4"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="lilith_stills/s5.png?v=1797229088" data-k="lilith_day_s5" data-port="1" data-head="СТИЛЛ 5 — третий дом: ссора родителей" data-en="At the third house, a baby cried while the parents argued. The father waited for the mother. The mother waited for the father. Then the grandmother came downstairs." data-ru="В третьем доме младенец плакал, пока родители ссорились. Отец ждал мать. Мать ждала отца. Тогда по лестнице спустилась бабушка." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 5 — третий дом: ссора родителей</div>
+<div class="tx">🎙 At the third house, a baby cried while the parents argued. The father waited for the mother. The mother waited for the father. Then the grandmother came downstairs.</div>
+<div class="ru">В третьем доме младенец плакал, пока родители ссорились. Отец ждал мать. Мать ждала отца. Тогда по лестнице спустилась бабушка.</div>
+<textarea class="cm" data-k="lilith_day_s5" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="lilith_day_s5"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="lilith_stills/s6.png?v=1797229088" data-k="lilith_day_s6" data-port="1" data-head="СТИЛЛ 6 — последний дом: Lilith у калитки" data-en="At the last house, a young mother named Anna slept alone. Her baby&#x27;s father worked nights in another town." data-ru="В последнем доме молодая мать по имени Anna спала одна. Отец её ребёнка работал по ночам в другом городе." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 6 — последний дом: Lilith у калитки</div>
+<div class="tx">🎙 At the last house, a young mother named Anna slept alone. Her baby&#x27;s father worked nights in another town.</div>
+<div class="ru">В последнем доме молодая мать по имени Anna спала одна. Отец её ребёнка работал по ночам в другом городе.</div>
+<textarea class="cm" data-k="lilith_day_s6" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="lilith_day_s6"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="lilith_stills/s7.png?v=1797229088" data-k="lilith_day_s7" data-port="1" data-head="СТИЛЛ 7 — полночь: Anna у кроватки" data-en="At midnight the baby cried, and Anna came to the crib at once." data-ru="В полночь младенец заплакал, и Anna сразу пришла к кроватке." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 7 — полночь: Anna у кроватки</div>
+<div class="tx">🎙 At midnight the baby cried, and Anna came to the crib at once.</div>
+<div class="ru">В полночь младенец заплакал, и Anna сразу пришла к кроватке.</div>
+<textarea class="cm" data-k="lilith_day_s7" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="lilith_day_s7"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="lilith_stills/s8.png?v=1797229089" data-k="lilith_day_s8" data-port="1" data-head="СТИЛЛ 8 — два часа ночи" data-en="At two, the baby cried a third time, and Anna slept through it. Lilith stood over the crib. The baby looked up at her and grew quiet." data-ru="В два часа младенец заплакал в третий раз, и Anna проспала этот плач. Lilith стояла над кроваткой. Младенец посмотрел на неё и затих." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 8 — два часа ночи</div>
+<div class="tx">🎙 At two, the baby cried a third time, and Anna slept through it. Lilith stood over the crib. The baby looked up at her and grew quiet.</div>
+<div class="ru">В два часа младенец заплакал в третий раз, и Anna проспала этот плач. Lilith стояла над кроваткой. Младенец посмотрел на неё и затих.</div>
+<textarea class="cm" data-k="lilith_day_s8" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="lilith_day_s8"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+</div>
+<div id="lb"><button class="x" onclick="closeLb()">×</button>
+<img id="lbimg" alt="">
+<div class="cap" id="lbcap"></div>
+<div class="txl" id="lbtx"></div>
+<div class="rul" id="lbru"></div>
+<textarea id="lbt" rows="2" placeholder="Комментарий…" oninput="lbSave(this)"></textarea>
+</div>
+<div id="cpmodal"><div style="color:#ffb020;font-weight:800;margin-bottom:8px">Зажми текст → Выбрать всё → Копировать</div>
+<textarea id="cptext" readonly></textarea>
+<button class="ghost" style="background:#262b33;color:#e8eaed;border:0;border-radius:8px;padding:10px 16px;margin-top:10px;font-weight:700;cursor:pointer" onclick="closeModal()">Закрыть</button></div>
+<script>
+const P='short_';
+const tas=[...document.querySelectorAll('textarea.cm')];
+const cbs=[...document.querySelectorAll('input.apcb')];
+function cnt(){let n=0;tas.forEach(t=>{if((localStorage.getItem(P+t.dataset.k)||'').trim())n++});document.getElementById('cnt').textContent=n+' коммент.'}
+function acnt(){let n=0;cbs.forEach(c=>{if(localStorage.getItem(P+c.dataset.k+'_approve')==='1')n++});document.getElementById('acnt').textContent='Утверждено на оживление: '+n+' из '+cbs.length}
+function save(t){localStorage.setItem(P+t.dataset.k,t.value);t.classList.toggle('has',!!t.value.trim());cnt();syncLb(t)}
+function syncLb(t){const lt=document.getElementById('lbt');if(lt&&lt.dataset.k===t.dataset.k&&lt.value!==t.value)lt.value=t.value}
+tas.forEach(t=>{const v=localStorage.getItem(P+t.dataset.k);if(v){t.value=v;t.classList.add('has')}t.addEventListener('input',()=>save(t))});
+cbs.forEach(c=>{const on=localStorage.getItem(P+c.dataset.k+'_approve')==='1';c.checked=on;c.closest('.card').classList.toggle('appr',on);c.addEventListener('change',()=>{localStorage.setItem(P+c.dataset.k+'_approve',c.checked?'1':'0');c.closest('.card').classList.toggle('appr',c.checked);acnt()})});
+function collect(){const lines=[];tas.forEach(t=>{const k=t.dataset.k;const ap=localStorage.getItem(P+k+'_approve')==='1';lines.push(k+': '+(ap?'\u2705 УТВЕРЖДЕНО НА ОЖИВЛЕНИЕ':'\u26d4 не утверждено'));const v=(localStorage.getItem(P+k)||t.value||'').trim();if(v)lines.push(k+' коммент: '+v)});return lines.join('\n')}
+function copyAll(){const out=collect();
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(out).then(()=>alert('Скопировано всё: комменты и отметки')).catch(()=>fallbackCopy(out))}else{fallbackCopy(out)}}
+function fallbackCopy(out){try{const ta=document.createElement('textarea');ta.value=out;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();const ok=document.execCommand('copy');document.body.removeChild(ta);if(ok){alert('Скопировано (запасной путь)');return}}catch(e){}showModal(out)}
+function showModal(out){document.getElementById('cptext').value=out;document.getElementById('cpmodal').classList.add('open')}
+function closeModal(){document.getElementById('cpmodal').classList.remove('open')}
+function backup(){const out=collect();const b=new Blob([out],{type:'text/plain'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='lilith_day_comments.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+function clr(){if(!confirm('Очистить все комментарии и отметки?'))return;tas.forEach(t=>{localStorage.removeItem(P+t.dataset.k);t.value='';t.classList.remove('has')});cbs.forEach(c=>{localStorage.removeItem(P+c.dataset.k+'_approve');c.checked=false;c.closest('.card').classList.remove('appr')});cnt();acnt()}
+let lbKey=null;
+function zoom(img){const lb=document.getElementById('lb');const li=document.getElementById('lbimg');li.src=img.src;li.className=img.dataset.port==='1'?'port':'';document.getElementById('lbcap').textContent=img.dataset.head;document.getElementById('lbtx').textContent=img.dataset.en;document.getElementById('lbru').textContent=img.dataset.ru;lbKey=img.dataset.k;const lt=document.getElementById('lbt');lt.dataset.k=lbKey;lt.value=localStorage.getItem(P+lbKey)||'';lb.classList.add('open')}
+function closeLb(){document.getElementById('lb').classList.remove('open')}
+function lbSave(t){localStorage.setItem(P+t.dataset.k,t.value);const card=document.querySelector('textarea.cm[data-k="'+t.dataset.k+'"]');if(card){card.value=t.value;card.classList.toggle('has',!!t.value.trim())}cnt()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeLb();closeModal()}});
+cnt();acnt();
+</script>
+</body></html>

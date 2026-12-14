@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krampus — «Один день из жизни монстра», ролик 5: щиты и кадры</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0d0f12;color:#e8eaed}
+.bar{position:sticky;top:0;z-index:50;background:#14171cee;backdrop-filter:blur(6px);padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;border-bottom:1px solid #262b33}
+.bar button{background:#ffb020;border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer}
+.bar button.ghost{background:#262b33;color:#e8eaed}
+.warn{width:100%;color:#ffb020;font-size:.85em}
+.card{background:#14171c;border:2px solid #262b33;border-radius:12px;padding:10px}
+.card.appr{border-color:#2ea043}
+.card img{width:100%;object-fit:cover;border-radius:8px;cursor:zoom-in;display:block;background:#000}
+.bn{font-weight:800;color:#ffb020;margin:8px 0 2px}
+.tx{color:#e8eaed}
+.ru{color:#9aa3ad;font-size:.88em;margin-top:2px}
+textarea.cm{width:100%;margin-top:8px;background:#0d0f12;color:#e8eaed;border:1px solid #333a45;border-radius:8px;padding:7px;font:inherit;resize:vertical}
+textarea.cm.has{border-color:#ffb020}
+label.ap{display:flex;gap:8px;align-items:center;margin-top:8px;cursor:pointer;color:#e8eaed}
+label.ap input{width:20px;height:20px;accent-color:#2ea043}
+#lb{position:fixed;inset:0;background:#000d;display:none;z-index:100;flex-direction:column;align-items:center;justify-content:center;padding:14px;overflow:auto}
+#lb.open{display:flex}
+#lb .x{position:absolute;top:10px;right:16px;font-size:30px;color:#fff;cursor:pointer;background:none;border:0}
+#cpmodal{position:fixed;inset:0;background:#000e;display:none;z-index:200;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+#cpmodal.open{display:flex}
+#cpmodal textarea{width:min(900px,94vw);height:50vh;background:#14171c;color:#e8eaed;border:1px solid #ffb020;border-radius:8px;padding:10px;font:inherit}
+
+body{font:15px/1.45 -apple-system,'Segoe UI',Roboto,sans-serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;padding:14px}
+.bar b{font-size:16px}
+.bar button{font-size:14px}
+#lb img{max-height:76vh;max-width:92vw;border-radius:10px}
+#lb img.port{max-width:70vw}
+#lb .cap{color:#ffb020;font-weight:800;margin:10px 0 4px}
+#lb .txl{max-width:900px;text-align:center}
+#lb .rul{color:#9aa3ad;font-size:.9em;max-width:900px;text-align:center}
+#lb textarea{width:min(900px,92vw);margin-top:10px;background:#14171c;color:#e8eaed;border:1px solid #ffb020;border-radius:8px;padding:9px;font:inherit}
+</style></head>
+<body>
+<div class="bar"><b>Krampus — «Один день из жизни монстра», ролик 5: щиты и кадры</b>
+<button onclick="copyAll()">📋 Скопировать все комменты</button>
+<button class="ghost" onclick="backup()">💾 Резервная копия</button>
+<button class="ghost" onclick="clr()">Очистить</button>
+<span id="cnt">0 коммент.</span><span id="acnt"></span>
+<div class="warn">⚠️ Комментарии и отметки живут только в этом браузере на этом устройстве: не открывай страницу в другом приложении и жми «Скопировать все комменты» или «💾 Резервная копия» до обновления страницы.</div>
+</div>
+<div class="grid">
+<div class="card">
+<img src="krampus_stills/sheet_krampus.png?v=1797229090" data-k="krampus_day_sheet1" data-port="1" data-head="ЩИТ — Krampus" data-en="Character sheet: Krampus. Front / profile / face close-up — three views on a dark studio background." data-ru="Щит персонажа: Krampus. Фронт / профиль / крупный план лица — три вида на тёмном студийном фоне." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">ЩИТ — Krampus</div>
+<div class="tx">🎙 Character sheet: Krampus. Front / profile / face close-up — three views on a dark studio background.</div>
+<div class="ru">Щит персонажа: Krampus. Фронт / профиль / крупный план лица — три вида на тёмном студийном фоне.</div>
+<textarea class="cm" data-k="krampus_day_sheet1" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="krampus_day_sheet1"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="krampus_stills/sheet_tomas.png?v=1797229090" data-k="krampus_day_sheet2" data-port="1" data-head="ЩИТ — Tomas (мальчик)" data-en="Character sheet: Tomas, a 9-year-old boy in a grey sweater. Front / profile / face close-up." data-ru="Щит персонажа: Tomas, мальчик 9 лет в сером свитере. Фронт / профиль / крупный план лица." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">ЩИТ — Tomas (мальчик)</div>
+<div class="tx">🎙 Character sheet: Tomas, a 9-year-old boy in a grey sweater. Front / profile / face close-up.</div>
+<div class="ru">Щит персонажа: Tomas, мальчик 9 лет в сером свитере. Фронт / профиль / крупный план лица.</div>
+<textarea class="cm" data-k="krampus_day_sheet2" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="krampus_day_sheet2"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="krampus_stills/s1.png?v=1797229090" data-k="krampus_day_s1" data-port="1" data-head="СТИЛЛ 1 — ПИК: руки из мешка" data-en="Inside the dark sack, small hands gripped the edge and held on. Outside, Krampus carried the sack through the snow. He stopped — and looked straight at you." data-ru="Внутри тёмного мешка маленькие руки вцепились в край. Снаружи Krampus нёс мешок сквозь снег. Он остановился — и посмотрел прямо на тебя." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 1 — ПИК: руки из мешка</div>
+<div class="tx">🎙 Inside the dark sack, small hands gripped the edge and held on. Outside, Krampus carried the sack through the snow. He stopped — and looked straight at you.</div>
+<div class="ru">Внутри тёмного мешка маленькие руки вцепились в край. Снаружи Krampus нёс мешок сквозь снег. Он остановился — и посмотрел прямо на тебя.</div>
+<textarea class="cm" data-k="krampus_day_s1" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="krampus_day_s1"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="krampus_stills/s2.png?v=1797229090" data-k="krampus_day_s2" data-port="1" data-head="СТИЛЛ 2 — сарай на закате" data-en="Krampus&#x27;s evening started at sunset on December the fifth, in a barn above the village. He read the list: seven names, to finish before sunrise." data-ru="Вечер Krampus начался на закате пятого декабря, в сарае над деревней. Он читал список: семь имён, закончить до рассвета." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 2 — сарай на закате</div>
+<div class="tx">🎙 Krampus&#x27;s evening started at sunset on December the fifth, in a barn above the village. He read the list: seven names, to finish before sunrise.</div>
+<div class="ru">Вечер Krampus начался на закате пятого декабря, в сарае над деревней. Он читал список: семь имён, закончить до рассвета.</div>
+<textarea class="cm" data-k="krampus_day_s2" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="krampus_day_s2"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="krampus_stills/s3.png?v=1797229091" data-k="krampus_day_s3" data-port="1" data-head="СТИЛЛ 3 — первый дом: правда" data-en="At the first house, a boy broke three windows. The boy cried and told his mother the truth. Krampus crossed the boy&#x27;s name out and left rods." data-ru="В первом доме мальчик разбил три окна. Мальчик заплакал и сказал матери правду. Krampus вычеркнул его имя и оставил розги." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 3 — первый дом: правда</div>
+<div class="tx">🎙 At the first house, a boy broke three windows. The boy cried and told his mother the truth. Krampus crossed the boy&#x27;s name out and left rods.</div>
+<div class="ru">В первом доме мальчик разбил три окна. Мальчик заплакал и сказал матери правду. Krampus вычеркнул его имя и оставил розги.</div>
+<textarea class="cm" data-k="krampus_day_s3" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="krampus_day_s3"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="krampus_stills/s4.png?v=1797229091" data-k="krampus_day_s4" data-port="1" data-head="СТИЛЛ 4 — второй дом: девочка и кошелёк" data-en="At the second house, a girl stole from her grandmother. She screamed sorry at Krampus, but her eyes stayed on her grandmother&#x27;s purse. The girl went in the sack." data-ru="Во втором доме девочка обокрала бабушку. Она кричала Krampus «прости», но её взгляд остался на кошельке бабушки. Девочка отправилась в мешок." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 4 — второй дом: девочка и кошелёк</div>
+<div class="tx">🎙 At the second house, a girl stole from her grandmother. She screamed sorry at Krampus, but her eyes stayed on her grandmother&#x27;s purse. The girl went in the sack.</div>
+<div class="ru">Во втором доме девочка обокрала бабушку. Она кричала Krampus «прости», но её взгляд остался на кошельке бабушки. Девочка отправилась в мешок.</div>
+<textarea class="cm" data-k="krampus_day_s4" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="krampus_day_s4"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="krampus_stills/s5.png?v=1797229091" data-k="krampus_day_s5" data-port="1" data-head="СТИЛЛ 5 — третий дом: близнецы" data-en="At the third house, twin brothers burned a neighbor&#x27;s fence. Each twin took the blame and begged Krampus to take only him. Krampus crossed out both names." data-ru="В третьем доме братья-близнецы сожгли забор соседа. Каждый взял вину на себя и умолял Krampus забрать только его. Krampus вычеркнул оба имени." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 5 — третий дом: близнецы</div>
+<div class="tx">🎙 At the third house, twin brothers burned a neighbor&#x27;s fence. Each twin took the blame and begged Krampus to take only him. Krampus crossed out both names.</div>
+<div class="ru">В третьем доме братья-близнецы сожгли забор соседа. Каждый взял вину на себя и умолял Krampus забрать только его. Krampus вычеркнул оба имени.</div>
+<textarea class="cm" data-k="krampus_day_s5" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="krampus_day_s5"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="krampus_stills/s6.png?v=1797229091" data-k="krampus_day_s6" data-port="1" data-head="СТИЛЛ 6 — богатый дом: ваза и копилка" data-en="The last name was Tomas, from the richest house on the street. At the window, Krampus watched the father hide a broken vase. In the kitchen, the mother counted Tomas&#x27;s piggy-bank coins." data-ru="Последним именем был Tomas из самого богатого дома на улице. У окна Krampus смотрел, как отец прячет разбитую вазу. На кухне мать считала монеты из копилки Томаса." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 6 — богатый дом: ваза и копилка</div>
+<div class="tx">🎙 The last name was Tomas, from the richest house on the street. At the window, Krampus watched the father hide a broken vase. In the kitchen, the mother counted Tomas&#x27;s piggy-bank coins.</div>
+<div class="ru">Последним именем был Tomas из самого богатого дома на улице. У окна Krampus смотрел, как отец прячет разбитую вазу. На кухне мать считала монеты из копилки Томаса.</div>
+<textarea class="cm" data-k="krampus_day_s6" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="krampus_day_s6"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="krampus_stills/s7.png?v=1797229091" data-k="krampus_day_s7" data-port="1" data-head="СТИЛЛ 7 — крыльцо: Tomas свободен" data-en="Krampus stopped and opened the sack. He lifted Tomas out onto the porch. &#x27;Your name is the smallest lie in this house,&#x27; Krampus said. Then he turned to the door." data-ru="Krampus остановился и раскрыл мешок. Он поднял Томаса на крыльцо. «Твоё имя — самая маленькая ложь в этом доме», — сказал Krampus. И повернулся к двери." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 7 — крыльцо: Tomas свободен</div>
+<div class="tx">🎙 Krampus stopped and opened the sack. He lifted Tomas out onto the porch. &#x27;Your name is the smallest lie in this house,&#x27; Krampus said. Then he turned to the door.</div>
+<div class="ru">Krampus остановился и раскрыл мешок. Он поднял Томаса на крыльцо. «Твоё имя — самая маленькая ложь в этом доме», — сказал Krampus. И повернулся к двери.</div>
+<textarea class="cm" data-k="krampus_day_s7" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="krampus_day_s7"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="krampus_stills/s8.png?v=1797229091" data-k="krampus_day_s8" data-port="1" data-head="СТИЛЛ 8 — рассвет: два имени" data-en="The list held one name when Krampus knocked. The list held two names when he left — and Tomas was not on the list." data-ru="Когда Krampus постучал, в списке было одно имя. Когда он ушёл, в списке было два имени — и Томаса среди них не было." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 8 — рассвет: два имени</div>
+<div class="tx">🎙 The list held one name when Krampus knocked. The list held two names when he left — and Tomas was not on the list.</div>
+<div class="ru">Когда Krampus постучал, в списке было одно имя. Когда он ушёл, в списке было два имени — и Томаса среди них не было.</div>
+<textarea class="cm" data-k="krampus_day_s8" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="krampus_day_s8"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+</div>
+<div id="lb"><button class="x" onclick="closeLb()">×</button>
+<img id="lbimg" alt="">
+<div class="cap" id="lbcap"></div>
+<div class="txl" id="lbtx"></div>
+<div class="rul" id="lbru"></div>
+<textarea id="lbt" rows="2" placeholder="Комментарий…" oninput="lbSave(this)"></textarea>
+</div>
+<div id="cpmodal"><div style="color:#ffb020;font-weight:800;margin-bottom:8px">Зажми текст → Выбрать всё → Копировать</div>
+<textarea id="cptext" readonly></textarea>
+<button class="ghost" style="background:#262b33;color:#e8eaed;border:0;border-radius:8px;padding:10px 16px;margin-top:10px;font-weight:700;cursor:pointer" onclick="closeModal()">Закрыть</button></div>
+<script>
+const P='short_';
+const tas=[...document.querySelectorAll('textarea.cm')];
+const cbs=[...document.querySelectorAll('input.apcb')];
+function cnt(){let n=0;tas.forEach(t=>{if((localStorage.getItem(P+t.dataset.k)||'').trim())n++});document.getElementById('cnt').textContent=n+' коммент.'}
+function acnt(){let n=0;cbs.forEach(c=>{if(localStorage.getItem(P+c.dataset.k+'_approve')==='1')n++});document.getElementById('acnt').textContent='Утверждено на оживление: '+n+' из '+cbs.length}
+function save(t){localStorage.setItem(P+t.dataset.k,t.value);t.classList.toggle('has',!!t.value.trim());cnt();syncLb(t)}
+function syncLb(t){const lt=document.getElementById('lbt');if(lt&&lt.dataset.k===t.dataset.k&&lt.value!==t.value)lt.value=t.value}
+tas.forEach(t=>{const v=localStorage.getItem(P+t.dataset.k);if(v){t.value=v;t.classList.add('has')}t.addEventListener('input',()=>save(t))});
+cbs.forEach(c=>{const on=localStorage.getItem(P+c.dataset.k+'_approve')==='1';c.checked=on;c.closest('.card').classList.toggle('appr',on);c.addEventListener('change',()=>{localStorage.setItem(P+c.dataset.k+'_approve',c.checked?'1':'0');c.closest('.card').classList.toggle('appr',c.checked);acnt()})});
+function collect(){const lines=[];tas.forEach(t=>{const k=t.dataset.k;const ap=localStorage.getItem(P+k+'_approve')==='1';lines.push(k+': '+(ap?'\u2705 УТВЕРЖДЕНО НА ОЖИВЛЕНИЕ':'\u26d4 не утверждено'));const v=(localStorage.getItem(P+k)||t.value||'').trim();if(v)lines.push(k+' коммент: '+v)});return lines.join('\n')}
+function copyAll(){const out=collect();
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(out).then(()=>alert('Скопировано всё: комменты и отметки')).catch(()=>fallbackCopy(out))}else{fallbackCopy(out)}}
+function fallbackCopy(out){try{const ta=document.createElement('textarea');ta.value=out;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();const ok=document.execCommand('copy');document.body.removeChild(ta);if(ok){alert('Скопировано (запасной путь)');return}}catch(e){}showModal(out)}
+function showModal(out){document.getElementById('cptext').value=out;document.getElementById('cpmodal').classList.add('open')}
+function closeModal(){document.getElementById('cpmodal').classList.remove('open')}
+function backup(){const out=collect();const b=new Blob([out],{type:'text/plain'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='krampus_day_comments.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+function clr(){if(!confirm('Очистить все комментарии и отметки?'))return;tas.forEach(t=>{localStorage.removeItem(P+t.dataset.k);t.value='';t.classList.remove('has')});cbs.forEach(c=>{localStorage.removeItem(P+c.dataset.k+'_approve');c.checked=false;c.closest('.card').classList.remove('appr')});cnt();acnt()}
+let lbKey=null;
+function zoom(img){const lb=document.getElementById('lb');const li=document.getElementById('lbimg');li.src=img.src;li.className=img.dataset.port==='1'?'port':'';document.getElementById('lbcap').textContent=img.dataset.head;document.getElementById('lbtx').textContent=img.dataset.en;document.getElementById('lbru').textContent=img.dataset.ru;lbKey=img.dataset.k;const lt=document.getElementById('lbt');lt.dataset.k=lbKey;lt.value=localStorage.getItem(P+lbKey)||'';lb.classList.add('open')}
+function closeLb(){document.getElementById('lb').classList.remove('open')}
+function lbSave(t){localStorage.setItem(P+t.dataset.k,t.value);const card=document.querySelector('textarea.cm[data-k="'+t.dataset.k+'"]');if(card){card.value=t.value;card.classList.toggle('has',!!t.value.trim())}cnt()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeLb();closeModal()}});
+cnt();acnt();
+</script>
+</body></html>
