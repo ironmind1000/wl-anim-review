@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teke Teke — «Один день из жизни монстра», ролик 1: щиты и кадры</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0d0f12;color:#e8eaed}
+.bar{position:sticky;top:0;z-index:50;background:#14171cee;backdrop-filter:blur(6px);padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;border-bottom:1px solid #262b33}
+.bar button{background:#ffb020;border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer}
+.bar button.ghost{background:#262b33;color:#e8eaed}
+.warn{width:100%;color:#ffb020;font-size:.85em}
+.card{background:#14171c;border:2px solid #262b33;border-radius:12px;padding:10px}
+.card.appr{border-color:#2ea043}
+.card img{width:100%;object-fit:cover;border-radius:8px;cursor:zoom-in;display:block;background:#000}
+.bn{font-weight:800;color:#ffb020;margin:8px 0 2px}
+.tx{color:#e8eaed}
+.ru{color:#9aa3ad;font-size:.88em;margin-top:2px}
+textarea.cm{width:100%;margin-top:8px;background:#0d0f12;color:#e8eaed;border:1px solid #333a45;border-radius:8px;padding:7px;font:inherit;resize:vertical}
+textarea.cm.has{border-color:#ffb020}
+label.ap{display:flex;gap:8px;align-items:center;margin-top:8px;cursor:pointer;color:#e8eaed}
+label.ap input{width:20px;height:20px;accent-color:#2ea043}
+#lb{position:fixed;inset:0;background:#000d;display:none;z-index:100;flex-direction:column;align-items:center;justify-content:center;padding:14px;overflow:auto}
+#lb.open{display:flex}
+#lb .x{position:absolute;top:10px;right:16px;font-size:30px;color:#fff;cursor:pointer;background:none;border:0}
+#cpmodal{position:fixed;inset:0;background:#000e;display:none;z-index:200;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+#cpmodal.open{display:flex}
+#cpmodal textarea{width:min(900px,94vw);height:50vh;background:#14171c;color:#e8eaed;border:1px solid #ffb020;border-radius:8px;padding:10px;font:inherit}
+
+body{font:17px/1.5 -apple-system,'Segoe UI',Roboto,sans-serif}
+.grid{display:grid;grid-template-columns:1fr;gap:16px;padding:12px}
+.bar b{font-size:17px}
+.bar button{border-radius:10px;padding:12px 16px;font-size:16px}
+.card{border-radius:14px}
+.card img{border-radius:10px}
+.bn{font-size:18px;margin:10px 0 2px}
+.ru{font-size:.92em;margin-top:3px}
+textarea.cm{margin-top:10px;border-radius:10px;padding:10px;min-height:64px}
+#lb{justify-content:flex-start}
+#lb img{width:100%;max-height:56vh;object-fit:contain;border-radius:10px;margin-top:34px}
+#lb img.port{width:auto;max-width:100%}
+#lb .cap{color:#ffb020;font-weight:800;margin:10px 0 4px;font-size:18px}
+#lb .txl{text-align:left;width:100%}
+#lb .rul{color:#9aa3ad;font-size:.92em;text-align:left;width:100%}
+#lb textarea{width:100%;margin-top:10px;background:#14171c;color:#e8eaed;border:1px solid #ffb020;border-radius:10px;padding:10px;font:inherit;min-height:80px}
+</style></head>
+<body>
+<div class="bar"><b>Teke Teke — «Один день из жизни монстра», ролик 1: щиты и кадры</b>
+<button onclick="copyAll()">📋 Скопировать все комменты</button>
+<button class="ghost" onclick="backup()">💾 Резервная копия</button>
+<button class="ghost" onclick="clr()">Очистить</button>
+<span id="cnt">0 коммент.</span><span id="acnt"></span>
+<div class="warn">⚠️ Комментарии и отметки живут только в этом браузере на этом устройстве: не открывай страницу в другом приложении и жми «Скопировать все комменты» или «💾 Резервная копия» до обновления страницы.</div>
+</div>
+<div class="grid">
+<div class="card">
+<img src="../teke_stills/sheet_teke.png?v=1797201779" data-k="teke_day_sheet1" data-port="0" data-head="ЩИТ — Teke Teke" data-en="Character sheet: Teke Teke. Front / profile / three-quarter / face close-up." data-ru="Щит персонажа: Teke Teke. Фронт / профиль / три четверти / крупный план лица." style="aspect-ratio:16/9" onclick="zoom(this)">
+<div class="bn">ЩИТ — Teke Teke</div>
+<div class="tx">🎙 Character sheet: Teke Teke. Front / profile / three-quarter / face close-up.</div>
+<div class="ru">Щит персонажа: Teke Teke. Фронт / профиль / три четверти / крупный план лица.</div>
+<textarea class="cm" data-k="teke_day_sheet1" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="teke_day_sheet1"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="../teke_stills/sheet_oldman.png?v=1797201779" data-k="teke_day_sheet2" data-port="0" data-head="ЩИТ — старик (последний пассажир)" data-en="Character sheet: the old man, the last passenger. Front / profile / three-quarter / face close-up." data-ru="Щит персонажа: старик, последний пассажир. Фронт / профиль / три четверти / крупный план лица." style="aspect-ratio:16/9" onclick="zoom(this)">
+<div class="bn">ЩИТ — старик (последний пассажир)</div>
+<div class="tx">🎙 Character sheet: the old man, the last passenger. Front / profile / three-quarter / face close-up.</div>
+<div class="ru">Щит персонажа: старик, последний пассажир. Фронт / профиль / три четверти / крупный план лица.</div>
+<textarea class="cm" data-k="teke_day_sheet2" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="teke_day_sheet2"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="../teke_stills/s1.png?v=1797201781" data-k="teke_day_s1" data-port="1" data-head="СТИЛЛ 1 — ПИК" data-en="The doors closed, and the train pulled out. The platform stood empty. Teke Teke crawled from the dark and closed her hand around the old man&#x27;s ankle." data-ru="Двери закрылись, и поезд ушёл. Платформа опустела. Teke Teke выползла из темноты и сомкнула руку на лодыжке старика." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 1 — ПИК</div>
+<div class="tx">🎙 The doors closed, and the train pulled out. The platform stood empty. Teke Teke crawled from the dark and closed her hand around the old man&#x27;s ankle.</div>
+<div class="ru">Двери закрылись, и поезд ушёл. Платформа опустела. Teke Teke выползла из темноты и сомкнула руку на лодыжке старика.</div>
+<textarea class="cm" data-k="teke_day_s1" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="teke_day_s1"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="../teke_stills/s2.png?v=1797201783" data-k="teke_day_s2" data-port="1" data-head="СТИЛЛ 2 — рассвет в тоннеле" data-en="But Teke Teke&#x27;s day started at dawn, in a tunnel under the platform. A law holds Teke Teke there: Teke Teke takes only the last passenger of the last train." data-ru="Но день Teke Teke начался на рассвете, в тоннеле под платформой. Закон держит Teke Teke там: Teke Teke забирает только последнего пассажира последнего поезда." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 2 — рассвет в тоннеле</div>
+<div class="tx">🎙 But Teke Teke&#x27;s day started at dawn, in a tunnel under the platform. A law holds Teke Teke there: Teke Teke takes only the last passenger of the last train.</div>
+<div class="ru">Но день Teke Teke начался на рассвете, в тоннеле под платформой. Закон держит Teke Teke там: Teke Teke забирает только последнего пассажира последнего поезда.</div>
+<textarea class="cm" data-k="teke_day_s2" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="teke_day_s2"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="../teke_stills/s3.png?v=1797201784" data-k="teke_day_s3" data-port="1" data-head="СТИЛЛ 3 — час пик сверху" data-en="At seven, the rush began above the tunnel. Hundreds of shoes crossed the platform over Teke Teke&#x27;s head. Teke Teke counted the trains: one, two, three." data-ru="В семь утра над тоннелем начался час пик. Сотни ботинок прошли по платформе над головой Teke Teke. Teke Teke считала поезда: один, два, три." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 3 — час пик сверху</div>
+<div class="tx">🎙 At seven, the rush began above the tunnel. Hundreds of shoes crossed the platform over Teke Teke&#x27;s head. Teke Teke counted the trains: one, two, three.</div>
+<div class="ru">В семь утра над тоннелем начался час пик. Сотни ботинок прошли по платформе над головой Teke Teke. Teke Teke считала поезда: один, два, три.</div>
+<textarea class="cm" data-k="teke_day_s3" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="teke_day_s3"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="../teke_stills/s4.png?v=1797201786" data-k="teke_day_s4" data-port="1" data-head="СТИЛЛ 4 — уборщик с лампой" data-en="At nine, a cleaner opened the tunnel door with a lamp. Teke Teke froze in the dark corner. The light stopped close to Teke Teke&#x27;s face." data-ru="В девять уборщик открыл дверь тоннеля с лампой. Teke Teke замерла в тёмном углу. Свет остановился рядом с лицом Teke Teke." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 4 — уборщик с лампой</div>
+<div class="tx">🎙 At nine, a cleaner opened the tunnel door with a lamp. Teke Teke froze in the dark corner. The light stopped close to Teke Teke&#x27;s face.</div>
+<div class="ru">В девять уборщик открыл дверь тоннеля с лампой. Teke Teke замерла в тёмном углу. Свет остановился рядом с лицом Teke Teke.</div>
+<textarea class="cm" data-k="teke_day_s4" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="teke_day_s4"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="../teke_stills/s5.png?v=1797201787" data-k="teke_day_s5" data-port="1" data-head="СТИЛЛ 5 — полдень, скамейка" data-en="At noon, an old man sat on the last bench, a paper bag on the old man&#x27;s knees. Trains came and left. The old man boarded none." data-ru="В полдень старик сидел на последней скамейке, бумажный пакет на коленях старика. Поезда приходили и уходили. Старик не сел ни в один." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 5 — полдень, скамейка</div>
+<div class="tx">🎙 At noon, an old man sat on the last bench, a paper bag on the old man&#x27;s knees. Trains came and left. The old man boarded none.</div>
+<div class="ru">В полдень старик сидел на последней скамейке, бумажный пакет на коленях старика. Поезда приходили и уходили. Старик не сел ни в один.</div>
+<textarea class="cm" data-k="teke_day_s5" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="teke_day_s5"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="../teke_stills/s6.png?v=1797201789" data-k="teke_day_s6" data-port="1" data-head="СТИЛЛ 6 — девочка у двери" data-en="In the afternoon, a girl opened the tunnel door, heard Teke Teke&#x27;s nails on the concrete, and ran to her mother. Teke Teke held still for an hour and lost the count." data-ru="Днём девочка открыла дверь тоннеля, услышала ногти Teke Teke по бетону и убежала к матери. Teke Teke замерла на час и сбилась со счёта." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 6 — девочка у двери</div>
+<div class="tx">🎙 In the afternoon, a girl opened the tunnel door, heard Teke Teke&#x27;s nails on the concrete, and ran to her mother. Teke Teke held still for an hour and lost the count.</div>
+<div class="ru">Днём девочка открыла дверь тоннеля, услышала ногти Teke Teke по бетону и убежала к матери. Teke Teke замерла на час и сбилась со счёта.</div>
+<textarea class="cm" data-k="teke_day_s6" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="teke_day_s6"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="../teke_stills/s7.png?v=1797201791" data-k="teke_day_s7" data-port="1" data-head="СТИЛЛ 7 — вечер, табло" data-en="In the evening, the crowds grew thin. Teke Teke counted the trains from the announcements. The old man sat on his bench. The loudspeaker named the last train." data-ru="Вечером толпы поредели. Teke Teke считала поезда по объявлениям. Старик сидел на своей скамейке. Громкоговоритель назвал последний поезд." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 7 — вечер, табло</div>
+<div class="tx">🎙 In the evening, the crowds grew thin. Teke Teke counted the trains from the announcements. The old man sat on his bench. The loudspeaker named the last train.</div>
+<div class="ru">Вечером толпы поредели. Teke Teke считала поезда по объявлениям. Старик сидел на своей скамейке. Громкоговоритель назвал последний поезд.</div>
+<textarea class="cm" data-k="teke_day_s7" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="teke_day_s7"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+<div class="card">
+<img src="../teke_stills/s8.png?v=1797201793" data-k="teke_day_s8" data-port="1" data-head="СТИЛЛ 8 — последний поезд, падение" data-en="The last train stopped, and the doors opened. The old man stood at the yellow line. A student hit the old man&#x27;s shoulder, and the old man fell." data-ru="Последний поезд остановился, и двери открылись. Старик стоял у жёлтой линии. Студент задел плечо старика, и старик упал." style="aspect-ratio:9/16" onclick="zoom(this)">
+<div class="bn">СТИЛЛ 8 — последний поезд, падение</div>
+<div class="tx">🎙 The last train stopped, and the doors opened. The old man stood at the yellow line. A student hit the old man&#x27;s shoulder, and the old man fell.</div>
+<div class="ru">Последний поезд остановился, и двери открылись. Старик стоял у жёлтой линии. Студент задел плечо старика, и старик упал.</div>
+<textarea class="cm" data-k="teke_day_s8" rows="2" placeholder="Комментарий…"></textarea>
+<label class="ap"><input type="checkbox" class="apcb" data-k="teke_day_s8"> ✅ Проверено мною, утверждено на оживление</label>
+</div>
+</div>
+<div id="lb"><button class="x" onclick="closeLb()">×</button>
+<img id="lbimg" alt="">
+<div class="cap" id="lbcap"></div>
+<div class="txl" id="lbtx"></div>
+<div class="rul" id="lbru"></div>
+<textarea id="lbt" rows="2" placeholder="Комментарий…" oninput="lbSave(this)"></textarea>
+</div>
+<div id="cpmodal"><div style="color:#ffb020;font-weight:800;margin-bottom:8px">Зажми текст → Выбрать всё → Копировать</div>
+<textarea id="cptext" readonly></textarea>
+<button class="ghost" style="background:#262b33;color:#e8eaed;border:0;border-radius:8px;padding:10px 16px;margin-top:10px;font-weight:700;cursor:pointer" onclick="closeModal()">Закрыть</button></div>
+<script>
+const P='short_';
+const tas=[...document.querySelectorAll('textarea.cm')];
+const cbs=[...document.querySelectorAll('input.apcb')];
+function cnt(){let n=0;tas.forEach(t=>{if((localStorage.getItem(P+t.dataset.k)||'').trim())n++});document.getElementById('cnt').textContent=n+' коммент.'}
+function acnt(){let n=0;cbs.forEach(c=>{if(localStorage.getItem(P+c.dataset.k+'_approve')==='1')n++});document.getElementById('acnt').textContent='Утверждено на оживление: '+n+' из '+cbs.length}
+function save(t){localStorage.setItem(P+t.dataset.k,t.value);t.classList.toggle('has',!!t.value.trim());cnt();syncLb(t)}
+function syncLb(t){const lt=document.getElementById('lbt');if(lt&&lt.dataset.k===t.dataset.k&&lt.value!==t.value)lt.value=t.value}
+tas.forEach(t=>{const v=localStorage.getItem(P+t.dataset.k);if(v){t.value=v;t.classList.add('has')}t.addEventListener('input',()=>save(t))});
+cbs.forEach(c=>{const on=localStorage.getItem(P+c.dataset.k+'_approve')==='1';c.checked=on;c.closest('.card').classList.toggle('appr',on);c.addEventListener('change',()=>{localStorage.setItem(P+c.dataset.k+'_approve',c.checked?'1':'0');c.closest('.card').classList.toggle('appr',c.checked);acnt()})});
+function collect(){const lines=[];tas.forEach(t=>{const k=t.dataset.k;const ap=localStorage.getItem(P+k+'_approve')==='1';lines.push(k+': '+(ap?'\u2705 УТВЕРЖДЕНО НА ОЖИВЛЕНИЕ':'\u26d4 не утверждено'));const v=(localStorage.getItem(P+k)||t.value||'').trim();if(v)lines.push(k+' коммент: '+v)});return lines.join('\n')}
+function copyAll(){const out=collect();
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(out).then(()=>alert('Скопировано всё: комменты и отметки')).catch(()=>fallbackCopy(out))}else{fallbackCopy(out)}}
+function fallbackCopy(out){try{const ta=document.createElement('textarea');ta.value=out;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();const ok=document.execCommand('copy');document.body.removeChild(ta);if(ok){alert('Скопировано (запасной путь)');return}}catch(e){}showModal(out)}
+function showModal(out){document.getElementById('cptext').value=out;document.getElementById('cpmodal').classList.add('open')}
+function closeModal(){document.getElementById('cpmodal').classList.remove('open')}
+function backup(){const out=collect();const b=new Blob([out],{type:'text/plain'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='teke_day_comments.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+function clr(){if(!confirm('Очистить все комментарии и отметки?'))return;tas.forEach(t=>{localStorage.removeItem(P+t.dataset.k);t.value='';t.classList.remove('has')});cbs.forEach(c=>{localStorage.removeItem(P+c.dataset.k+'_approve');c.checked=false;c.closest('.card').classList.remove('appr')});cnt();acnt()}
+let lbKey=null;
+function zoom(img){const lb=document.getElementById('lb');const li=document.getElementById('lbimg');li.src=img.src;li.className=img.dataset.port==='1'?'port':'';document.getElementById('lbcap').textContent=img.dataset.head;document.getElementById('lbtx').textContent=img.dataset.en;document.getElementById('lbru').textContent=img.dataset.ru;lbKey=img.dataset.k;const lt=document.getElementById('lbt');lt.dataset.k=lbKey;lt.value=localStorage.getItem(P+lbKey)||'';lb.classList.add('open')}
+function closeLb(){document.getElementById('lb').classList.remove('open')}
+function lbSave(t){localStorage.setItem(P+t.dataset.k,t.value);const card=document.querySelector('textarea.cm[data-k="'+t.dataset.k+'"]');if(card){card.value=t.value;card.classList.toggle('has',!!t.value.trim())}cnt()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeLb();closeModal()}});
+cnt();acnt();
+</script>
+</body></html>
